@@ -1,0 +1,680 @@
+2026/03/29 05:32:56 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000507b88?, {0xc00013a121?, 0x4665fd?}, {0xc00013a120, 0xa}, {0xc0001360c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00013a120, 0xa}, {0xc0001360c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a120, 0xa}, {0xc0001360c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a0e0?, 0xc000120080?}, {0xc000140020, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000120080})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:32:56 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0000a3b88?, {0xc00011a3b1?, 0x4665fd?}, {0xc00011a3b0, 0xa}, {0xc0004be3e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00011a3b0, 0xa}, {0xc0004be3e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001a41a0, {0x8ee3c2, 0x3}, {0xc00011a3b0, 0xa}, {0xc0004be3e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001a41a0, {0x8ee3c2, 0x3}, {0xc00011a370?, 0xc00011c4d0?}, {0xc00012a0e8, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001a41a0, {0x8edf18, 0x1}, {0x9bc900, 0xc00011c4d0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001a41a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:32:56 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000091b88?, {0xc00046c521?, 0x4665fd?}, {0xc00046c520, 0xa}, {0xc0004620c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00046c520, 0xa}, {0xc0004620c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046c520, 0xa}, {0xc0004620c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046c410?, 0xc0004320e0?}, {0xc0005a6028, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004320e0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:32:57 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004c5b88?, {0xc00051e121?, 0x4665fd?}, {0xc00051e120, 0xa}, {0xc000460080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00051e120, 0xa}, {0xc000460080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00051e120, 0xa}, {0xc000460080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00051e0e0?, 0xc0000220b0?}, {0xc00012a310, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0000220b0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:32:58 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00013fb88?, {0xc000442451?, 0x4665fd?}, {0xc000442450, 0xa}, {0xc0001200a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000442450, 0xa}, {0xc0001200a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000442450, 0xa}, {0xc0001200a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000442390?, 0xc000400100?}, {0xc00005e2c0, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000400100})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:33:00 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000091b88?, {0xc0004bc191?, 0x4665fd?}, {0xc0004bc190, 0xa}, {0xc0004ba0a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0004bc190, 0xa}, {0xc0004ba0a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc0004bc190, 0xa}, {0xc0004ba0a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc0004bc150?, 0xc000482100?}, {0xc00012a338, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000482100})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:33:03 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004a7b88?, {0xc00013a111?, 0x4665fd?}, {0xc00013a110, 0xa}, {0xc0004340a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00013a110, 0xa}, {0xc0004340a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a110, 0xa}, {0xc0004340a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a0d0?, 0xc0003fc090?}, {0xc00005e2c0, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0003fc090})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:33:10 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00047fb88?, {0xc0004c4121?, 0x4665fd?}, {0xc0004c4120, 0xa}, {0xc00043a080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0004c4120, 0xa}, {0xc00043a080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004c4120, 0xa}, {0xc00043a080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004c40e0?, 0xc0004040b0?}, {0xc00005e298, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004040b0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:33:23 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00028bb88?, {0xc0005704f1?, 0x4665fd?}, {0xc0005704f0, 0xa}, {0xc0005680e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0005704f0, 0xa}, {0xc0005680e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001561a0, {0x8ee3c2, 0x3}, {0xc0005704f0, 0xa}, {0xc0005680e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001561a0, {0x8ee3c2, 0x3}, {0xc0005704a0?, 0xc000536120?}, {0xc000122300, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001561a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000536120})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001561a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:33:49 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00047fb88?, {0xc00013a121?, 0x4665fd?}, {0xc00013a120, 0xa}, {0xc00043a080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00013a120, 0xa}, {0xc00043a080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a120, 0xa}, {0xc00043a080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a0e0?, 0xc0004040a0?}, {0xc00005e298, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004040a0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:34:40 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000547b88?, {0xc000012161?, 0x4665fd?}, {0xc000012160, 0xa}, {0xc000332080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012160, 0xa}, {0xc000332080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001bc1a0, {0x8ee3c2, 0x3}, {0xc000012160, 0xa}, {0xc000332080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001bc1a0, {0x8ee3c2, 0x3}, {0xc000012120?, 0xc0000220a0?}, {0xc000158018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001bc1a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0000220a0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001bc1a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:35:41 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004fdb88?, {0xc000012181?, 0x4665fd?}, {0xc000012180, 0xa}, {0xc0002c2080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012180, 0xa}, {0xc0002c2080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc00014e1a0, {0x8ee3c2, 0x3}, {0xc000012180, 0xa}, {0xc0002c2080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc00014e1a0, {0x8ee3c2, 0x3}, {0xc000012140?, 0xc0001320f0?}, {0xc000000018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc00014e1a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0001320f0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc00014e1a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:36:41 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00050bb88?, {0xc000686171?, 0x4665fd?}, {0xc000686170, 0xa}, {0xc0004600c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000686170, 0xa}, {0xc0004600c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc000686170, 0xa}, {0xc0004600c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc000686130?, 0xc00068a140?}, {0xc00012a338, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc00068a140})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:37:41 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004c1b88?, {0xc000440261?, 0x4665fd?}, {0xc000440260, 0xa}, {0xc0004a40c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000440260, 0xa}, {0xc0004a40c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000440260, 0xa}, {0xc0004a40c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000440220?, 0xc0004a8080?}, {0xc0004ca020, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004a8080})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:38:41 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004a7b88?, {0xc00013a121?, 0x4665fd?}, {0xc00013a120, 0xa}, {0xc000436080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00013a120, 0xa}, {0xc000436080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a120, 0xa}, {0xc000436080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00013a0e0?, 0xc0004040b0?}, {0xc00005e298, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004040b0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:39:41 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004d7b88?, {0xc00046c281?, 0x4665fd?}, {0xc00046c280, 0xa}, {0xc00045e080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00046c280, 0xa}, {0xc00045e080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046c280, 0xa}, {0xc00045e080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046c1d0?, 0xc0004d80e0?}, {0xc000000018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004d80e0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:40:42 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000123b88?, {0xc0004c4121?, 0x4665fd?}, {0xc0004c4120, 0xa}, {0xc0004a40e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0004c4120, 0xa}, {0xc0004a40e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004c4120, 0xa}, {0xc0004a40e0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004c40e0?, 0xc0004a8090?}, {0xc0004ca030, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004a8090})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:41:42 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00058fb88?, {0xc000102131?, 0x4665fd?}, {0xc000102130, 0xa}, {0xc0002f6080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000102130, 0xa}, {0xc0002f6080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000d81a0, {0x8ee3c2, 0x3}, {0xc000102130, 0xa}, {0xc0002f6080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000d81a0, {0x8ee3c2, 0x3}, {0xc0001020f0?, 0xc0001040d0?}, {0xc00021e018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000d81a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0001040d0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000d81a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:42:42 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0001bdb88?, {0xc0004ea441?, 0x4665fd?}, {0xc0004ea440, 0xa}, {0xc0004e40c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0004ea440, 0xa}, {0xc0004e40c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001601a0, {0x8ee3c2, 0x3}, {0xc0004ea440, 0xa}, {0xc0004e40c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001601a0, {0x8ee3c2, 0x3}, {0xc0004ea3f0?, 0xc0004ae0d0?}, {0xc00012a328, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001601a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004ae0d0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001601a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:43:42 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000587b88?, {0xc000474461?, 0x4665fd?}, {0xc000474460, 0xa}, {0xc00046a0c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000474460, 0xa}, {0xc00046a0c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000ec1a0, {0x8ee3c2, 0x3}, {0xc000474460, 0xa}, {0xc00046a0c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000ec1a0, {0x8ee3c2, 0x3}, {0xc000474420?, 0xc0004360e0?}, {0xc0000b8310, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000ec1a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004360e0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000ec1a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:44:42 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00014bb88?, {0xc000012861?, 0x4665fd?}, {0xc000012860, 0xa}, {0xc00007eec0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012860, 0xa}, {0xc00007eec0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000012860, 0xa}, {0xc00007eec0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000012160?, 0xc0000221e0?}, {0xc00047a028, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0000221e0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:45:43 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000145b88?, {0xc000492341?, 0x4665fd?}, {0xc000492340, 0xa}, {0xc0001360c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000492340, 0xa}, {0xc0001360c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000492340, 0xa}, {0xc0001360c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004922d0?, 0xc00045a100?}, {0xc0004ec028, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc00045a100})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:46:43 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004f7b88?, {0xc00024e121?, 0x4665fd?}, {0xc00024e120, 0xa}, {0xc00024a0c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00024e120, 0xa}, {0xc00024a0c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00024e120, 0xa}, {0xc00024a0c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc00024e0e0?, 0xc000232100?}, {0xc00005e318, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000232100})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:47:43 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004a7b88?, {0xc000442211?, 0x4665fd?}, {0xc000442210, 0xa}, {0xc000438080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000442210, 0xa}, {0xc000438080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000442210, 0xa}, {0xc000438080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000442100?, 0xc0003fa0a0?}, {0xc000504020, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0003fa0a0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:48:43 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0000afb88?, {0xc000012171?, 0x4665fd?}, {0xc000012170, 0xa}, {0xc0005860c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012170, 0xa}, {0xc0005860c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001521a0, {0x8ee3c2, 0x3}, {0xc000012170, 0xa}, {0xc0005860c0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001521a0, {0x8ee3c2, 0x3}, {0xc000012130?, 0xc0000220f0?}, {0xc00005e028, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001521a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0000220f0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001521a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:49:43 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0000a3b88?, {0xc0004da471?, 0x4665fd?}, {0xc0004da470, 0xa}, {0xc0004d4080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0004da470, 0xa}, {0xc0004d4080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001d21a0, {0x8ee3c2, 0x3}, {0xc0004da470, 0xa}, {0xc0004d4080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001d21a0, {0x8ee3c2, 0x3}, {0xc0004da320?, 0xc0005400e0?}, {0xc0001942b8, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001d21a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0005400e0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001d21a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:50:44 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004c3b88?, {0xc00046a5c1?, 0x4665fd?}, {0xc00046a5c0, 0xa}, {0xc000164ea0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00046a5c0, 0xa}, {0xc000164ea0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046a5c0, 0xa}, {0xc000164ea0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046a440?, 0xc0000220b0?}, {0xc000534028, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0000220b0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:51:44 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc00013fb88?, {0xc000440391?, 0x4665fd?}, {0xc000440390, 0xa}, {0xc000438080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000440390, 0xa}, {0xc000438080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc000440390, 0xa}, {0xc000438080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004402d0?, 0xc000022140?}, {0xc000120018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000022140})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:52:44 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000235b88?, {0xc000012181?, 0x4665fd?}, {0xc000012180, 0xa}, {0xc0004ac0a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012180, 0xa}, {0xc0004ac0a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc00014e1a0, {0x8ee3c2, 0x3}, {0xc000012180, 0xa}, {0xc0004ac0a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc00014e1a0, {0x8ee3c2, 0x3}, {0xc000012140?, 0xc000022140?}, {0xc00005e060, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc00014e1a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000022140})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc00014e1a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:53:44 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000243b88?, {0xc000114141?, 0x4665fd?}, {0xc000114140, 0xa}, {0xc0004f2080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000114140, 0xa}, {0xc0004f2080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001a21a0, {0x8ee3c2, 0x3}, {0xc000114140, 0xa}, {0xc0004f2080, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001a21a0, {0x8ee3c2, 0x3}, {0xc000114100?, 0xc000116100?}, {0xc000124058, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001a21a0, {0x8edf18, 0x1}, {0x9bc900, 0xc000116100})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001a21a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:54:45 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000123b88?, {0xc000012161?, 0x4665fd?}, {0xc000012160, 0xa}, {0xc0006120a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012160, 0xa}, {0xc0006120a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001d21a0, {0x8ee3c2, 0x3}, {0xc000012160, 0xa}, {0xc0006120a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001d21a0, {0x8ee3c2, 0x3}, {0xc000012120?, 0xc0006140b0?}, {0xc000000018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001d21a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0006140b0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001d21a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:55:45 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc000233b88?, {0xc000012241?, 0x4665fd?}, {0xc000012240, 0xa}, {0xc00007e160, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc000012240, 0xa}, {0xc00007e160, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc00014e1a0, {0x8ee3c2, 0x3}, {0xc000012240, 0xa}, {0xc00007e160, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc00014e1a0, {0x8ee3c2, 0x3}, {0xc000012200?, 0xc0000221a0?}, {0xc00050a018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc00014e1a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0000221a0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc00014e1a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:56:45 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004c3b88?, {0xc00046a4d1?, 0x4665fd?}, {0xc00046a4d0, 0xa}, {0xc000164ea0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc00046a4d0, 0xa}, {0xc000164ea0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046a4d0, 0xa}, {0xc000164ea0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0001621a0, {0x8ee3c2, 0x3}, {0xc00046a480?, 0xc0004300a0?}, {0xc000002018, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0001621a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004300a0})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0001621a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f
+2026/03/29 05:57:45 [db] ✅  MySQL connection established
+panic: catch-all wildcard '*filepath' in new path '/*filepath' conflicts with existing path segment 'health' in existing prefix '/health'
+
+goroutine 1 [running]:
+github.com/gin-gonic/gin.(*node).insertChild(0xc0004c7b88?, {0xc0004cc121?, 0x4665fd?}, {0xc0004cc120, 0xa}, {0xc0004340a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:358 +0xbc5
+github.com/gin-gonic/gin.(*node).addRoute(0x8ee3c2?, {0xc0004cc120, 0xa}, {0xc0004340a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/tree.go:254 +0x9c6
+github.com/gin-gonic/gin.(*Engine).addRoute(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004cc120, 0xa}, {0xc0004340a0, 0x4, 0x4})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:349 +0x252
+github.com/gin-gonic/gin.(*RouterGroup).handle(0xc0000c01a0, {0x8ee3c2, 0x3}, {0xc0004cc0e0?, 0xc0004a6080?}, {0xc0004d2020, 0x1, 0x0?})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:89 +0x145
+github.com/gin-gonic/gin.(*RouterGroup).GET(...)
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:117
+github.com/gin-gonic/gin.(*RouterGroup).StaticFS(0xc0000c01a0, {0x8edf18, 0x1}, {0x9bc900, 0xc0004a6080})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:211 +0x16d
+github.com/gin-gonic/gin.(*RouterGroup).Static(0xc0000c01a0, {0x8edf18, 0x1}, {0x8fa52d, 0xa})
+	/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/routergroup.go:198 +0x92
+main.main()
+	/src/api/main.go:51 +0x18f

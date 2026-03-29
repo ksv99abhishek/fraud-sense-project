@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Large dataset
+ml/creditcard.csv
+
+# ML artifacts (volume mounted, don't bake into API image)
+ml/fraud_model.pkl
+ml/scaler.pkl
+ml/metrics_report.txt
+
+# Git
+.git/
+.gitignore
+
+# Go
+vendor/
+api/main.exe
+
+# OS
+.DS_Store
+Thumbs.db

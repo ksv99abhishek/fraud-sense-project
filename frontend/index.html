@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraud-Sense Engine | Security Dashboard</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="brand">
+                <i data-lucide="shield-alert" class="brand-icon"></i>
+                <div>
+                    <h1>Fraud-Sense</h1>
+                    <span class="badge">PROD ENVIRONMENT</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i data-lucide="activity"></i> Scanner</a>
+                <a href="#" class="nav-item"><i data-lucide="database"></i> Data Lake</a>
+                <a href="#" class="nav-item"><i data-lucide="settings"></i> Engine Settings</a>
+            </nav>
+
+            <div class="model-status">
+                <div class="status-header">
+                    <span>ML Inference Engine</span>
+                    <div class="pulse-dot"></div>
+                </div>
+                <div class="status-details">
+                    <p>Model: Random Forest (SMOTE)</p>
+                    <p>F1-Score: 0.82</p>
+                    <p>Latency: <span id="latency-metric">12ms</span></p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <h2>Live Transaction Analysis</h2>
+                <div class="user-profile">
+                    <span>Recruiter Demo</span>
+                    <img src="https://ui-avatars.com/api/?name=Recruiter&background=0D8ABC&color=fff" alt="User">
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Scanner Input Panel -->
+                <section class="scan-panel glass-panel">
+                    <div class="panel-header">
+                        <h3><i data-lucide="cpu"></i> Evaluate Transaction</h3>
+                    </div>
+                    
+                    <form id="scan-form" class="scan-form">
+                        <button type="submit" class="btn btn-primary btn-scan" id="main-execute-btn">
+                            <i data-lucide="scan"></i> Execute Analysis
+                        </button>
+                        
+                        <div class="scan-form-inputs">
+                            <div class="form-group">
+                                <label for="txn-id">Transaction ID</label>
+                                <input type="text" id="txn-id" value="TXN-DEMO-001" readonly>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="amount">Amount ($)</label>
+                                    <input type="number" id="amount" step="0.01" value="245.00" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="merchant">Merchant</label>
+                                    <input type="text" id="merchant" value="Best Buy Electronics" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Data Injection Sandbox (For Demo)</label>
+                                <div class="demo-buttons">
+                                    <button type="button" class="btn btn-outline" onclick="fillLegitimate()">
+                                        <i data-lucide="check-circle"></i> Inject Legitimate
+                                    </button>
+                                    <button type="button" class="btn btn-danger" onclick="fillFraud()">
+                                        <i data-lucide="alert-triangle"></i> Inject Deep Fraud
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-group" style="margin-top: 10px; border-top: 1px solid var(--panel-border); padding-top: 20px;">
+                                <label>Bulk Processing (Upload Dataset)</label>
+                                <input type="file" id="csv-upload" accept=".csv" style="padding: 10px; font-size: 0.85rem;">
+                                <button type="button" class="btn btn-outline" id="btn-batch-upload" style="margin-top: 12px; width: 100%;">
+                                    <i data-lucide="upload-cloud"></i> Run Batch CSV Scan
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Scanning Overlay -->
+                    <div id="scanning-overlay" class="scanning-overlay hidden">
+                        <div class="spinner"></div>
+                        <p>ML Engine Processing...</p>
+                        <p class="scan-pcas">Extracting 30 PCA features</p>
+                    </div>
+                </section>
+
+                <!-- Results & History Panel -->
+                <section class="results-panel">
+                    <!-- Latest Result Card -->
+                    <div id="latest-result" class="result-card glass-panel hidden">
+                        <div class="result-header">
+                            <h3 id="result-status-title">Legitimate</h3>
+                            <span id="result-score" class="score-badge">98% Confidence</span>
+                        </div>
+                        <p id="result-message" class="result-message">Transaction processed successfully.</p>
+                        
+                        <div class="feature-bars">
+                            <div class="bar-group">
+                                <span>Algorithmic Risk</span>
+                                <div class="progress-track"><div id="risk-bar" class="progress-fill"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Split Live Feeds -->
+                    <div class="split-feed" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: 1; min-height: 0;">
+                        <!-- Fraud Feed -->
+                        <div class="live-feed glass-panel">
+                            <div class="panel-header" style="justify-content: space-between; display: flex;">
+                                <h3><i data-lucide="alert-triangle" style="color: var(--danger);"></i> Detected Fraud</h3>
+                                <span class="badge" id="fraud-count" style="background: var(--danger-bg); color: var(--danger); font-size: 0.9rem;">0</span>
+                            </div>
+                            <div id="fraud-log" class="audit-list">
+                                <div class="empty-log">Awaiting fraud hits...</div>
+                            </div>
+                        </div>
+
+                        <!-- Legitimate Feed -->
+                        <div class="live-feed glass-panel">
+                            <div class="panel-header" style="justify-content: space-between; display: flex;">
+                                <h3><i data-lucide="check-circle" style="color: var(--success);"></i> Legitimate</h3>
+                                <span class="badge" id="legit-count" style="background: var(--success-bg); color: var(--success); font-size: 0.9rem;">0</span>
+                            </div>
+                            <div id="legit-log" class="audit-list">
+                                <div class="empty-log">Awaiting generic traffic...</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Inject JS data -->
+    <script src="app.js?v=2"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

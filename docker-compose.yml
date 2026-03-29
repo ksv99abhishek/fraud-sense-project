@@ -1,0 +1,87 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# fraud-sense/docker-compose.yml
+# One-click orchestration: MySQL → Python ML Service → Go API
+#
+# Prerequisites:
+#   1. Run `python ml/train_model.py` once to generate:
+#        ml/fraud_model.pkl
+#        ml/scaler.pkl
+#   2. Then:  docker compose up --build
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ── MySQL 8.0 ──────────────────────────────────────────────────────────────
+  mysql:
+    image: mysql:8.0
+    container_name: fraud-sense-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: fraud_sense_db
+    ports:
+      - "3307:3306"
+    volumes:
+      # Auto-run schema on first boot
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      # Persist data across restarts
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # ── Python Inference Microservice ──────────────────────────────────────────
+  ml-service:
+    build:
+      context: ./ml
+      dockerfile: Dockerfile
+    container_name: fraud-sense-ml
+    restart: unless-stopped
+    environment:
+      ML_PORT: "5001"
+    ports:
+      - "5001:5001"
+    volumes:
+      # Mount trained artifacts from the host into the container at runtime.
+      # Run `python ml/train_model.py` first to generate these files.
+      - ./ml/fraud_model.pkl:/app/fraud_model.pkl:ro
+      - ./ml/scaler.pkl:/app/scaler.pkl:ro
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:5001/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  # ── Go / Gin API ────────────────────────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    container_name: fraud-sense-api
+    restart: unless-stopped
+    environment:
+      PORT: "8080"
+      GIN_MODE: release
+      MYSQL_DSN: "root:root@tcp(mysql:3306)/fraud_sense_db?parseTime=true&charset=utf8mb4"
+      ML_SERVICE_URL: "http://ml-service:5001"
+    ports:
+      - "8080:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      ml-service:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  mysql_data:
+    driver: local

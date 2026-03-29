@@ -1,0 +1,22 @@
+# ── Python artefacts ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# ── ML artefacts (trained locally, not in VCS) ────────────────────────────────
+ml/fraud_model.pkl
+ml/scaler.pkl
+ml/metrics_report.txt
+
+# Large dataset — never commit
+ml/creditcard.csv
+
+# ── Go ────────────────────────────────────────────────────────────────────────
+vendor/
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
